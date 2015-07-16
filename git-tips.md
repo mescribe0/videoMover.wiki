@@ -1,5 +1,5 @@
 # submodule
-##Récupérer un dépôt
+##Récupérer un dépôt avec submodule
 
     git clone --recursive https://github.com/mescribe0/videoMover.git
 
@@ -13,7 +13,7 @@ ou
     # ou
     git submodule update --init
 
-## Récupérer une mise à jour
+## Intégrer mise à jour d'un submodule
     cd videoMover/lib
     git fetch
     git log --oneline origin/master -10
