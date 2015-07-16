@@ -4,7 +4,8 @@
 
 ou
 
-   git clone https://github.com/mescribe0/videoMover.git
-   cd videoMover
-   git submodule init
-   git submodule update
+    git clone https://github.com/mescribe0/videoMover.git
+    cd videoMover
+    git submodule init
+    git submodule update
+
