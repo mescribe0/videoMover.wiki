@@ -1,6 +1,6 @@
 # submodule
 
-`git clone --recursive https://github.com/mescribe0/videoMover.git`
+    git clone --recursive https://github.com/mescribe0/videoMover.git
 
 ou
 
