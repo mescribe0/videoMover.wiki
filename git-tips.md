@@ -12,3 +12,16 @@ ou
     git submodule update
     # ou
     git submodule update --init
+
+## Récupérer une mise à jour
+    cd videoMover/lib
+    git ftech
+    git log --oneline origin/master -10
+    git checkout -q <id>
+
+    cd ..
+    git status
+    git diff
+    git diff --submodule=log
+    git commit -am "Mise à jour du submodule <id>"
+    git push
