@@ -15,7 +15,7 @@ ou
 
 ## Récupérer une mise à jour
     cd videoMover/lib
-    git ftech
+    git fetch
     git log --oneline origin/master -10
     git checkout -q <id>
 
